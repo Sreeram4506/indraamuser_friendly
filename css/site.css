@@ -1869,3 +1869,19 @@ h2.panel__subhead { line-height: 1.5; }
 .static-content[hidden] { display: none; }
 
 .trustbar__logo picture { display: contents; }
+
+/* --------------------------------------------------------------------------
+   7h. IT support services section (follows the services overview)
+   -------------------------------------------------------------------------- */
+
+.itsup__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 16px; margin-top: 28px; }
+.itsup__card { position: relative; display: flex; flex-direction: column; gap: 8px; padding: 24px 22px; border: 1px solid var(--color-divider); background: var(--color-surface); transition: border-color .25s ease, transform .25s ease; }
+.itsup__card:hover { border-color: var(--color-accent); transform: translateY(-3px); }
+.itsup__no { font-size: 12px; font-weight: 600; letter-spacing: .12em; color: var(--color-accent-300); font-feature-settings: 'tnum' 1; }
+.itsup__h { margin: 0; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(19px, 2vw, 22px); line-height: 1.1; letter-spacing: .02em; text-transform: uppercase; color: var(--color-text); }
+.itsup__card p { margin: 0; font-size: 14px; line-height: 21px; color: color-mix(in srgb, var(--color-text) 68%, transparent); }
+.itsup__card--cta { justify-content: center; align-items: flex-start; background: var(--color-accent-900); border-color: var(--color-accent-900); }
+.itsup__card--cta:hover { transform: none; border-color: var(--color-accent); }
+.itsup__card--cta .itsup__h { color: var(--color-bg); }
+.itsup__card--cta p { color: color-mix(in srgb, var(--color-bg) 78%, transparent); margin-bottom: 8px; }
+.itsup__card--cta .svcov__link { color: var(--color-accent-300); }
