@@ -27,6 +27,11 @@
   force = true
 
 [[redirects]]
+  from = "/ai-automation-boston.html"
+  to = "/ai-automation-usa.html"
+  status = 301
+
+[[redirects]]
   from = "/blog*"
   to = "/"
   status = 301

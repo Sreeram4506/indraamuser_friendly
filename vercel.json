@@ -6,6 +6,7 @@
     { "source": "/verify/:id", "destination": "/verify.html" }
   ],
   "redirects": [
+    { "source": "/ai-automation-boston.html", "destination": "/ai-automation-usa.html", "permanent": true },
     { "source": "/admin", "destination": "/", "permanent": false },
     { "source": "/admin.html", "destination": "/", "permanent": false },
     { "source": "/admin-certificates.html", "destination": "/", "permanent": false },
